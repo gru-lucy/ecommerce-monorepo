@@ -4,9 +4,9 @@
   "description": "Microservice of inventory management",
   "main": "index.ts",
   "scripts": {
-    "start": "ts-node src/index.ts",
-    "build": "tsc",
-    "dev": "ts-node-dev src/index.ts",
+    "start": "node init && ts-node src/index.ts",
+    "build": "node init && tsc",
+    "dev": "node init && ts-node-dev src/index.ts",
     "drizzle:generate": "drizzle-kit generate",
     "drizzle:push": "drizzle-kit push",
     "drizzle:seed": "ts-node -r esbuild-register ./src/db/seed.ts",
